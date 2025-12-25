@@ -1,0 +1,18 @@
+model = "gpt-5.2-codex"
+model_reasoning_effort = "xhigh"
+
+# Use the following command to create a symbolic link to the source directory.
+# Doing so wil let the "projects" path defined below resolve for use in codex.
+# Be sure to execute codex cli with the --cd option to make it use this
+# directory; if you don't do so, codex will resolve the symlink and use the
+# /actual/location/of/HN2. A local command defined in .envrc takes care of
+# this, so executing `codex` will automatically use this option. The location
+# `/var/tmp/` was used here because it is the only world-writable directory
+# defined in Filesystem Hierarchy Standard.
+#
+# ln -s /actual/location/of/HN2 /var/tmp/
+#
+# codex --cd /var/tmp/HN2
+
+[projects."/var/tmp/HN2"]
+trust_level = "trusted"
